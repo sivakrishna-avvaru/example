@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: samples
+  description: creating sample
+  annotations:
+    github.com/project-slug: /
+spec:
+  type: service
+  owner: sivakrishna-avvaru
+  lifecycle: experimental
+
